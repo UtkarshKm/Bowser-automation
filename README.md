@@ -1,3 +1,7 @@
+## 🚧 Work in progress 🚧
+# ONLY RUN FormAgent.js
+
+
 # Bowser-automation
 
 This repository contains simple Puppeteer-based scripts to automate form interactions. The key file `formAgent.js` extracts form inputs from a page and fills them using provided user data. The code is a starting point for converting into an LLM-driven agent.
