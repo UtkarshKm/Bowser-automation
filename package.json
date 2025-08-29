@@ -1,0 +1,9 @@
+{
+	"type": "module",
+	"dependencies": {
+		"@openai/agents": "^0.0.17",
+		"dotenv": "^14.0.0",
+		"puppeteer": "^24.17.0",
+		"zod": "^3.25.76"
+	}
+}
